@@ -1,21 +1,13 @@
 #!/bin/bash
 # Author: Mackenzie Bednar
-# Purpose: To count up and down from 1 to 25 and back down to 1 from 25
+# Purpose: To count up from 1 to 50
 
-echo "Counting up"
+echo "Counting started"
 
-for number in {1..25}
+for number in {1..50}
 do
   echo "$number"
 done
 
-echo "Finished counting up."
-echo " "
-echo "Counting down"
+echo "Finished counting."
 
-for number in {25..1}
-do
-  echo "$number"
-done
-
-echo "Finished counting down."
